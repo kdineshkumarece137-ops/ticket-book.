@@ -1,0 +1,265 @@
+
+*{  
+    font-family: 'Nunito Sans', sans-serif;
+    padding: 0%;
+    margin: 0%;
+    color: rgb(0, 0, 0);
+}
+.logo{
+    height: 120px;
+    width: 120px;
+    margin-top: 30px;
+}
+.nav-container{
+    background-color: lightblue;
+    border-bottom-left-radius: 4rem;
+    border-bottom-right-radius: 4rem;
+    display: flex;
+
+}
+.titlename{
+    display: inline;
+    font-size: 45px;
+    margin-top: 19.5px;
+}
+.searchbar{
+    height: 20px;
+    width: 10%;
+    padding: 2px;
+    border-radius: 30px;
+    text-align: center;
+    position: relative;
+    top: 33px;
+    left: 47%;
+    text-align: center;
+    transition: 2s;
+}
+button{
+    height: 26px;
+    width: 2%;
+    padding: 2px;
+    border-radius: 70px;
+    text-align: center;
+    position: relative;
+    top: 35px;
+    left: 47.5%;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+button:hover{
+    background-color: #30bae4;
+}
+.Recent{
+    margin-top: 20px;
+    padding-left: 20px;
+    text-decoration: none;
+    text-align: center;
+}
+.movie-poster{
+    margin-top: 20px;
+}
+
+.movie-poster p{
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+.movie-poster img{
+    border-radius: 5rem;
+}
+.movie-poster .box2{
+    width: 100%;
+    height: 100vh;
+    border: 1px solid;
+    background-image: url(./img/download.jfif);
+
+}
+.head{
+    margin-top: 20px;
+    padding-left: 20px;
+    text-decoration: none;
+    text-align: center;
+}
+.box1 img{
+    margin-top: 50px;
+    padding-left: 260px;
+    padding-right: 210px;
+    text-decoration: none;
+    text-align: center;
+   
+}
+.Box{
+    width: 20px;
+    padding: 20px;
+    text-align: center;
+    width: max-content;
+    height: 350px;
+    display: inline-block;
+    padding-left: 11%;
+    flex-direction: column;
+    justify-content: space-around;
+}
+h3{
+    background-color: pink;
+    color: aliceblue;
+    border: 2px;
+    border-radius: 10px;
+    width: 100px;
+    display: inline-block;
+}
+h3:hover{
+    color: black;
+    background-color: red;
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: white;
+    
+}
+a:hover{
+    color: white;
+    background-color: red;
+}
+.signup{
+    background-color: aqua;
+    height: 30px;
+    width: 5%;
+    padding-top: 5px;
+    border-radius: 20px;
+    text-align: center;
+    position: relative;
+    top: 30px;
+    font-size: medium;
+    left: 47%;
+}
+.login{
+    height: 30px;
+    width: 5%;
+    margin-top: 5px;
+    text-align: center;
+    position: relative;
+    top: 30px;
+    font-size: medium;
+    left: 47.5%;
+}
+.signup:hover{
+    transition: 2s;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+}
+.login:hover{
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+}
+.heading2{
+    text-decoration: none;
+    text-align: center;
+}
+.heading2 .Box a{
+    color: black;
+}
+iframe{
+    position: relative;
+    align-items: center;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 5%);
+}
+@media (max-width: 1000px) {
+    body {
+        display: inlineck if needed 
+    }
+    .nav-container {
+        width: 100%;
+        color: white;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 10px 0;
+        background-color: #000; /* optional: add bg for visibility */
+    }
+    .titlename {
+        display: inline;
+        position: fixed;
+        top: 10px;
+        left: 10px;
+        color: white;
+        z-index: 3;
+    }
+    .logo {
+        position: fixed;
+        top: 10px;
+        right: 10px;
+        z-index: 3;
+    }
+    .Recent {
+        position: absolute; /* fixed from font-display */
+        top: 60px;
+        left: 10px;
+        color: white;
+    }
+    .Box {
+        padding: 10px;
+        margin-top: 50px;
+        transform: translate(14%, -5%);
+        position: fixed;
+        top: 100px; /* set explicit top */
+        left: 10%;
+        display: flex; /* for flex-wrap */
+        flex-wrap: nowrap;
+        grid-row-start: 3;
+        grid-row-end: 6;
+        background: rgba(255, 255, 255, 0.1); /* optional background */
+        z-index: 1;
+    }
+    a {
+        justify-content: center;
+        position: relative;
+        margin: 0;
+        padding: 0;
+        transform: translate(20%, -5%); /* reduced translation for better fit */
+        color: white;
+        text-decoration: none;
+    }
+    iframe {
+        position: relative;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, 5%);
+        width: 90vw; /* responsive width */
+        height: 50vh; /* responsive height */
+        border: none;
+    }
+    .searchbar {
+        display: flex;
+        position: absolute;
+        top: 10px;
+        left: 80%;
+        background-color: whitesmoke;
+        border: none;
+        padding: 5px;
+        border-radius: 4px;
+        z-index: 3;
+    }
+    button {
+        display: flex;
+        position: fixed;
+        top: 37px;
+        right: 10px; /* changed to right for better layout */
+        padding-left: 0; /* removed excessive padding */
+        border: none;
+        background: none;
+        color: white;
+        cursor: pointer;
+        z-index: 3;
+    }
+    .signup, .login {
+        display: none;
+    }
+}
